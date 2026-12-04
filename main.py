@@ -62,4 +62,4 @@ def c(T,V):
  te=next((t[i] for i in R(u)if t[i]>=X[j]-w and S[i]>=bl+.7*(lv-bl)),t[-1])
  return L,H(X[j]-(.4*w if L=='step_stable' else 2*w),te,lv,bl,X[d]+3*w,1)
 E=os.getenv;D,O=E('MAKEFUN_INPUT_DIR','.'),E('MAKEFUN_OUTPUT_DIR','.');f=os.listdir(D)[0];T,V=json.load(open(D+'/'+f)).values();L,o=c(T,V);json.dump({'label':L,'onset_time':o},open(O+'/'+f[:-3]+'.out','w'))
-_=0
+_acc8r2=2
